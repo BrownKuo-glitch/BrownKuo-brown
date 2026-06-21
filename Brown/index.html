@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郭哲瑋 (布朗) | 台灣房屋 新店央北團隊</title>
+    <!-- 引入 Tailwind CSS (用於快速質感排版) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome (用於社群圖示) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1e293b', // 沉穩深藍
+                            gold: '#ea580c', // 台灣房屋橘/質感橘
+                            light: '#f8fafc' // 乾淨背景
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 增加一些滑動進入的動畫效果，提升高級感 */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .link-card {
+            opacity: 0;
+            animation: fadeInUp 0.5s ease-out forwards;
+        }
+        .link-card:nth-child(1) { animation-delay: 0.1s; }
+        .link-card:nth-child(2) { animation-delay: 0.2s; }
+        .link-card:nth-child(3) { animation-delay: 0.3s; }
+        .link-card:nth-child(4) { animation-delay: 0.4s; }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4 md:p-8 font-sans antialiased text-slate-800">
+
+    <!-- 主體名片卡片 -->
+    <div class="max-w-md w-full bg-white rounded-[2rem] shadow-2xl overflow-hidden relative animate-fade-in-up">
+        
+        <!-- 頂部背景裝飾 (深藍色底) -->
+        <div class="h-40 bg-brand-blue relative overflow-hidden">
+            <!-- 裝飾用幾何圖形 -->
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-white opacity-5 rounded-full blur-2xl"></div>
+            <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/30 to-transparent"></div>
+        </div>
+
+        <!-- 個人資訊區塊 -->
+        <div class="relative px-8 pb-8 flex flex-col items-center -mt-20 z-10">
+            
+            <!-- 大頭貼區塊 -->
+            <div class="relative mb-4">
+                <!-- ★ 圖片已設定為讀取同資料夾的 Q版圖 ★ -->
+                <img id="profile-img" 
+                     src="IMG_6695.JPG" 
+                     onerror="this.onerror=null; this.src='https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-6/659732771_26788950177357418_336857709869715432_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=MgA7wn2agC4Q7kNvwESknLj&_nc_oc=AdoXmNfwQ7G7e-nbXl6dOUgbx-NGyfpUW5VX3QAncjsnox8ZcmHOhvodOdDMNlQj_Bk&_nc_zt=23&_nc_ht=scontent-tpe1-1.xx&_nc_gid=VsymaGCbCICPNJwqgBDwcw&_nc_ss=7a3a8&oh=00_Af0kXw3Y96rDQQbrvktITeTj9sGW9BSVbFfEVxnbxCRcoQ&oe=69D2A1CA';" 
+                     alt="郭哲瑋 (布朗)" 
+                     class="w-36 h-36 rounded-full border-4 border-white shadow-lg object-cover bg-gray-200">
+            </div>
+
+            <!-- 姓名與職稱 -->
+            <h1 class="text-2xl font-bold text-slate-900 tracking-wide">郭哲瑋 (布朗)</h1>
+            <div class="inline-block mt-2 px-3 py-1 bg-orange-50 border border-orange-200 rounded-full">
+                <p class="text-sm text-brand-gold font-bold tracking-wider">台灣房屋 ｜ 新店央北團隊</p>
+            </div>
+            
+            <!-- 聯絡方式快捷鍵 -->
+            <div class="flex space-x-3 mt-5 w-full max-w-[280px]">
+                <a href="tel:0930741931" class="flex-1 flex items-center justify-center py-2.5 bg-slate-800 text-white rounded-xl shadow-sm hover:bg-slate-700 transition-colors font-medium text-sm">
+                    <i class="fas fa-phone-alt mr-2"></i>撥打電話
+                </a>
+                <a href="https://line.me/ti/p/~a0930741931" target="_blank" class="flex-1 flex items-center justify-center py-2.5 bg-[#06C755] text-white rounded-xl shadow-sm hover:bg-[#05b34c] transition-colors font-medium text-sm">
+                    <i class="fab fa-line text-lg mr-1.5"></i>加 LINE
+                </a>
+            </div>
+
+            <!-- 簡介文字 -->
+            <p class="text-center text-slate-500 text-sm mt-5 leading-relaxed font-medium">
+                📍 新店央北旗艦特許加盟店<br>
+                為您把關好房，破解市場迷思。<br>
+                👇 歡迎點擊追蹤，掌握最新房市動態
+            </p>
+        </div>
+
+        <!-- 社群連結按鈕區塊 -->
+        <div class="px-8 pb-10 space-y-4">
+            
+            <!-- YouTube 連結 (已加上 ?openExternalBrowser=1 強制跳轉外部開啟) -->
+            <a href="https://youtube.com/@a0930741931?openExternalBrowser=1" target="_blank" class="link-card block group">
+                <div class="flex items-center p-4 bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-md hover:border-red-200 hover:bg-red-50 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-slate-50 text-red-600 flex items-center justify-center group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fab fa-youtube text-2xl"></i>
+                    </div>
+                    <div class="ml-4 flex-grow">
+                        <h2 class="font-bold text-slate-800 text-base">YouTube 頻道</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">高畫質房產知識庫</p>
+                    </div>
+                    <i class="fas fa-arrow-right text-slate-300 group-hover:text-red-400 group-hover:-translate-x-1 transition-transform duration-300"></i>
+                </div>
+            </a>
+
+            <!-- Instagram 連結 (已加上 ?openExternalBrowser=1 強制跳轉外部開啟) -->
+            <a href="https://www.instagram.com/a0930741931/?openExternalBrowser=1" target="_blank" class="link-card block group">
+                <div class="flex items-center p-4 bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-md hover:border-pink-200 hover:bg-pink-50 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-slate-50 text-pink-600 flex items-center justify-center group-hover:bg-gradient-to-tr group-hover:from-yellow-400 group-hover:via-pink-500 group-hover:to-purple-500 group-hover:text-white transition-all duration-300">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </div>
+                    <div class="ml-4 flex-grow">
+                        <h2 class="font-bold text-slate-800 text-base">Instagram</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">日常動態與精華短影音</p>
+                    </div>
+                    <i class="fas fa-arrow-right text-slate-300 group-hover:text-pink-400 group-hover:-translate-x-1 transition-transform duration-300"></i>
+                </div>
+            </a>
+
+            <!-- TikTok 連結 (已加上 ?openExternalBrowser=1 強制跳轉外部開啟) -->
+            <a href="https://www.tiktok.com/@brownkuo?openExternalBrowser=1" target="_blank" class="link-card block group">
+                <div class="flex items-center p-4 bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-md hover:border-slate-300 hover:bg-slate-50 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-slate-50 text-slate-800 flex items-center justify-center group-hover:bg-slate-800 group-hover:text-white transition-colors duration-300">
+                        <i class="fab fa-tiktok text-xl"></i>
+                    </div>
+                    <div class="ml-4 flex-grow">
+                        <h2 class="font-bold text-slate-800 text-base">TikTok</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">輕鬆看懂房產避坑指南</p>
+                    </div>
+                    <i class="fas fa-arrow-right text-slate-300 group-hover:text-slate-600 group-hover:-translate-x-1 transition-transform duration-300"></i>
+                </div>
+            </a>
+
+            <!-- Facebook 連結 (已加上 ?openExternalBrowser=1 強制跳轉外部開啟) -->
+            <a href="https://www.facebook.com/share/1bEys9enTS/?openExternalBrowser=1" target="_blank" class="link-card block group">
+                <div class="flex items-center p-4 bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-200 hover:bg-blue-50 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-slate-50 text-blue-600 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </div>
+                    <div class="ml-4 flex-grow">
+                        <h2 class="font-bold text-slate-800 text-base">Facebook</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">最新市場圖文資訊</p>
+                    </div>
+                    <i class="fas fa-arrow-right text-slate-300 group-hover:text-blue-400 group-hover:-translate-x-1 transition-transform duration-300"></i>
+                </div>
+            </a>
+            
+        </div>
+        
+        <!-- 實體店面資訊 -->
+        <div class="px-8 pb-6 text-center">
+            <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                <i class="fas fa-map-marker-alt text-brand-gold mb-2 text-xl"></i>
+                <h3 class="font-bold text-slate-800 text-sm mb-1">新北市新店區十四張路59號1樓</h3>
+                <p class="text-xs text-slate-500">歡迎來店喝杯咖啡，聊聊您的購屋需求！</p>
+            </div>
+        </div>
+
+        <!-- 底部裝飾與法定經紀人資訊 -->
+        <div class="bg-slate-800 py-5 text-center px-4">
+            <p class="text-[11px] text-slate-400 leading-relaxed mb-1">
+                台灣房屋新店央北旗艦特許加盟店<br>
+                弘年房屋仲介有限公司 (統編：90576238)<br>
+                經紀人：吳沛瑋(100)新北經字第002481號
+            </p>
+            <p class="text-[10px] text-slate-500 mt-2">© 2026 郭哲瑋 (布朗) 房產顧問</p>
+        </div>
+
+    </div>
+</body>
+</html>
